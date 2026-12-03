@@ -37,3 +37,5 @@ public class diamond_using_coordiantes {
 	   
 }
 }
+
+//IT WILL WORK WITHEVEN AND ODD NUMBER
